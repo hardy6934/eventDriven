@@ -1,0 +1,15 @@
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\bin\Debug\net9.0\AuthenticationService.Messaging.deps.json
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\bin\Debug\net9.0\AuthenticationService.Messaging.dll
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\bin\Debug\net9.0\AuthenticationService.Messaging.pdb
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\bin\Debug\net9.0\AuthenticationService.Core.dll
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\bin\Debug\net9.0\AuthenticationService.Core.pdb
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.csproj.AssemblyReference.cache
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.AssemblyInfoInputs.cache
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.AssemblyInfo.cs
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.csproj.CoreCompileInputs.cache
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\Authenti.AB3F8B8D.Up2Date
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.dll
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\refint\AuthenticationService.Messaging.dll
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\AuthenticationService.Messaging.pdb
+D:\ASP.NET\Microservices\AuthenticationService\AuthenticationService.Messaging\obj\Debug\net9.0\ref\AuthenticationService.Messaging.dll

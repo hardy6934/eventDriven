@@ -1,0 +1,12 @@
+D:\ASP.NET\Microservices\UserService\UserService.Core\bin\Debug\net9.0\UserService.Core.deps.json
+D:\ASP.NET\Microservices\UserService\UserService.Core\bin\Debug\net9.0\UserService.Core.dll
+D:\ASP.NET\Microservices\UserService\UserService.Core\bin\Debug\net9.0\UserService.Core.pdb
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.csproj.AssemblyReference.cache
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.AssemblyInfoInputs.cache
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.AssemblyInfo.cs
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.csproj.CoreCompileInputs.cache
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.dll
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\refint\UserService.Core.dll
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\UserService.Core.pdb
+D:\ASP.NET\Microservices\UserService\UserService.Core\obj\Debug\net9.0\ref\UserService.Core.dll

@@ -1,0 +1,17 @@
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.Repositories.deps.json
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.Repositories.dll
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.Repositories.pdb
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.Abstractions.dll
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.DataBase.dll
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.Abstractions.pdb
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\bin\Debug\net9.0\UserService.DataBase.pdb
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.csproj.AssemblyReference.cache
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.AssemblyInfoInputs.cache
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.AssemblyInfo.cs
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.csproj.CoreCompileInputs.cache
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserServ.4B21A907.Up2Date
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.dll
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\refint\UserService.Repositories.dll
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\UserService.Repositories.pdb
+D:\ASP.NET\Microservices\UserService\UserService.Repositories\obj\Debug\net9.0\ref\UserService.Repositories.dll

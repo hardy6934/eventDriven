@@ -1,0 +1,14 @@
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\bin\Debug\net9.0\UserService.DataBase.deps.json
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\bin\Debug\net9.0\UserService.DataBase.runtimeconfig.json
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\bin\Debug\net9.0\UserService.DataBase.dll
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\bin\Debug\net9.0\UserService.DataBase.pdb
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.csproj.AssemblyReference.cache
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.AssemblyInfoInputs.cache
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.AssemblyInfo.cs
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.csproj.CoreCompileInputs.cache
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.dll
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\refint\UserService.DataBase.dll
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.pdb
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\UserService.DataBase.genruntimeconfig.cache
+D:\ASP.NET\Microservices\UserService\UserService.DataBase\obj\Debug\net9.0\ref\UserService.DataBase.dll
