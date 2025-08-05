@@ -1,2 +1,2 @@
 # eventDriven
-2 service and RabbitMQ
+2 services and RabbitMQ
